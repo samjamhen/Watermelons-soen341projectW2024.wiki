@@ -36,7 +36,7 @@ git push origin branch-name
 ```
 
 ## Commit Guidelines
-Effective commit messages are crucial for maintaining a clear and understandable history of changes in your project. Follow these [guidelines](https://www.conventionalcommits.org/en/v1.0.0/) for writing informative and consistent commit messages
+Effective commit messages are crucial for maintaining a clear and understandable history of changes in your project. Follow these [guidelines](https://www.conventionalcommits.org/en/v1.0.0/) for writing informative and consistent commit messages.
 
 Example of a Commit Message:
 ```
