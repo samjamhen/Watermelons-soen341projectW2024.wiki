@@ -70,6 +70,17 @@ Effective issue tracking is crucial for organizing, prioritizing, and managing t
 1. Creating issues:
    - Use the "Issues" tab to create new user stories, tasks, or bugs.
    - Provide a detailed title and description for each issue to clearly communicate its purpose and requirements.
+   - The issues are named according to the organization of the core features of the project. This structure represents a hierarchical organization of 
+     requirements, starting from a high-level feature down to specific tasks necessary for its implementation.
+     
+     For example:
+        ```
+        FEATURE: 3.2. CRUD operations on users
+
+        USER STORY: U.S 3.2.1: As a system administrator, I want to CREATE new users so that I can manage access for individuals within the system.
+
+        TASK ASSOCIATED: TASK 3.2.1.1: Establish a connection between our server and MongoDB 
+        ```
 2. Assigning and Prioritizing issues:
    - Assign issues to team members responsible for their implementation.
    - Prioritize issues based on their importance, urgency, and impact on project goals.
