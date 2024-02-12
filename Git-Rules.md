@@ -90,4 +90,4 @@ Effective issue tracking is crucial for organizing, prioritizing, and managing t
    - Use a rule such as one hour of effort equals one point to estimate the points for each issue.
 4. Closing issues:
    - Close issue when they are completed, resolved, or no longer relevant.
-   - An issue can also be closed by linked a PR to the issue.
+   - An issue can also be closed by linking a PR to the issue.
